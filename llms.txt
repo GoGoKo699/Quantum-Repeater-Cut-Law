@@ -1,0 +1,25 @@
+# Quantum Repeater Cut Law
+
+> Finite one-shot entanglement swapping with a sharp success probability and an explicit attaining helper measurement. A conditional-fidelity extension resolves the entire frontier for identical qutrit spike spectra.
+
+## Orientation
+
+- [Project overview](README.md): Results, reader routes, and reproduction instructions.
+- [Science map](science/README.md): How the source, projected rectangle, flow and fidelity arguments fit together.
+
+## Theorems and implementation
+
+- [Source and target](science/model.md): Known pure helper state, product-basis-diagonal endpoint marginal, exact target rank and acceptance flag.
+- [Exact probability](science/exact-cut-law.md): Rectangle converse for separable operations, weakest-link reduction at rank two and a strict qutrit example.
+- [Attaining instrument](science/attaining-instrument.md): Capacitated flow, partial-matching decomposition, phase measurement, correction and resource accounting.
+- [Qutrit fidelity frontier](science/fidelity-frontier.md): Optimal conditional squared fidelity at fixed acceptance probability for links with two equal small Schmidt probabilities.
+
+## Study and reproduce
+
+- [Learning guide](learning/README.md): Self-directed path from measurements to locally prepared maximally entangled states.
+- [Watrous bridge](learning/SOURCE_BRIDGE.md): Textbook sections, notation and project-specific proof dependencies.
+- [Thirty milestones](learning/MILESTONES.md): Project questions, dependencies and reading targets.
+- [Worked tutorial](learning/TUTORIAL.md): Reproduce the qutrit cut, instrument and fidelity bound by hand.
+- [Finite verification](verification/README.md): Commands, fixtures and the boundary between checks and proof.
+- [Related work](references/RELATED_WORK.md): Swapping, entanglement of assistance, deterministic swaps and the prior qubit case.
+- [Bibliography](references/references.bib): Structured references used by the scientific account.
