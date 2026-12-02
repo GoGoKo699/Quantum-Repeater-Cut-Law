@@ -2,6 +2,8 @@
 
 **How often can one repeater turn two imperfect pure links into an exact maximally entangled pair?** The answer depends on the joint weight of the Schmidt tails. With two identical qutrit links of probabilities $`(0.8,0.1,0.1)`$, the best end-to-end success probability is **12%**. Either link on its own converts with probability **30%**, and cyclic Bell swapping followed by optimal filtering succeeds **9%** of the time.
 
+With a passive photon-counting relay and one auxiliary photon, the exact yield for the same links lies between **3.42825%** and **10.4830%**. The [optical comparison](science/one-auxiliary-comparison.md) relates this gap to the joint cut and explains how a calibrated photon mismatch changes the fidelity ceiling. [Photonic-Swapping-Fidelity](https://github.com/GoGoKo699/Photonic-Swapping-Fidelity/blob/main/science/qutrit-one-auxiliary.md)
+
 ## The exact probability
 
 Let $`P_{ij}`$ be the known diagonal probabilities of the two endpoint systems in a product basis. The helper holds a purification. For independent pure links with Schmidt probability vectors $`a,b`$, this table is $`P_{ij}=a_i b_j`$. The largest probability of heralding an exact maximally entangled state of Schmidt rank $`k`$ is
@@ -27,6 +29,7 @@ For two identical links with Schmidt probabilities $`(1-2\eta,\eta,\eta)`$, the 
 | Why can adaptive local operations achieve no higher exact yield? | [Exact rectangle-cut law](science/exact-cut-law.md) |
 | How do we build the attaining measurement? | [Flow and measurement](science/attaining-instrument.md) |
 | How does the optimum change with conditional fidelity? | [Qutrit fidelity frontier](science/fidelity-frontier.md) |
+| How does a passive relay change the qutrit frontier? | [One-auxiliary optical comparison](science/one-auxiliary-comparison.md) |
 | Which conclusions follow from earlier swapping results? | [Related work](references/RELATED_WORK.md) |
 
 The [science map](science/README.md) connects the proof, instrument and physical examples. The model uses known pure resources, calibrated local measurements and classical communication. The probabilities count all attempts after the source state is supplied.

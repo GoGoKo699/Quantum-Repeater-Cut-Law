@@ -6,6 +6,7 @@ A repeater receives two known pure links and tries to produce an exact maximally
 2. [Exact cut law](exact-cut-law.md) proves the converse by projecting the output of every successful product Kraus operator and pulling that projection back to the input rectangle.
 3. [Attaining instrument](attaining-instrument.md) uses capacitated flow to allocate the diagonal probabilities. A coherent Fourier measurement of the matched alternatives prepares a maximally entangled pair with a known phase.
 4. [Qutrit fidelity frontier](fidelity-frontier.md) gives the optimal conditional fidelity at every success probability for identical links of spectrum $`(1-2\eta,\eta,\eta)`$. Its construction interpolates from exact heralding to deterministic delivery.
+5. [One-auxiliary optical comparison](one-auxiliary-comparison.md) compares the unrestricted helper with passive photon counting for the same qutrit links.
 
 ## What the cuts measure
 
