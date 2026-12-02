@@ -1,0 +1,47 @@
+# Quantum Repeater Cut Law
+
+**How often can one repeater turn two imperfect pure links into an exact maximally entangled pair?** The answer depends on the joint weight of the Schmidt tails. With two identical qutrit links of probabilities $`(0.8,0.1,0.1)`$, the best end-to-end success probability is **12%**. Either link on its own converts with probability **30%**, and cyclic Bell swapping followed by optimal filtering succeeds **9%** of the time.
+
+## The exact probability
+
+Let $`P_{ij}`$ be the known diagonal probabilities of the two endpoint systems in a product basis. The helper holds a purification. For independent pure links with Schmidt probability vectors $`a,b`$, this table is $`P_{ij}=a_i b_j`$. The largest probability of heralding an exact maximally entangled state of Schmidt rank $`k`$ is
+
+```math
+p_k^*(P)=\min_{S,T:\; |S^c|+|T^c|<k}
+  \frac{k\sum_{i\in S,\,j\in T}P_{ij}}{k-|S^c|-|T^c|}.
+```
+
+The sets $`S,T`$ are groups of basis labels at the two endpoints. Each successful branch must put at least a fraction $`(k-|S^c|-|T^c|)/k`$ of its ideal mass into the corresponding rectangle after appropriate local projection. The qutrit example uses the $`2\times 2`$ rectangle formed by both small Schmidt probabilities. Its mass is $`0.04`$, and each exact success must draw at least one third of its weight there.
+
+One helper measurement attains the bound even when the converse allows all separable operations. The helper computes a capacitated bipartite flow from $`P`$, decomposes it into weighted matchings of $`k`$ coordinate pairs, and measures a Fourier phase while preserving coherence within the selected matching. The endpoints use the labels to relabel their basis states and correct the phase. Every attempt uses one copy of the supplied source. The [instrument](science/attaining-instrument.md) accounts for its outcome labels and calibrated filters.
+
+## When fidelity can vary
+
+For two identical links with Schmidt probabilities $`(1-2\eta,\eta,\eta)`$, the [fidelity frontier](science/fidelity-frontier.md) gives the maximum conditional fidelity with a maximally entangled qutrit at each acceptance probability. A single helper measurement attains the frontier through deterministic delivery. A bound on the four blocks obtained by separating the large Schmidt coordinate from the two small ones certifies the optimum. At $`\eta=0.1`$, the optimal exact yield is $`0.12`$ and the two-tail cut continues to determine the frontier up to acceptance $`0.36`$.
+
+## Read the science
+
+| Question | Start here |
+| --- | --- |
+| What are the source, the allowed operations and the success criterion? | [Model and scope](science/model.md) |
+| Why can adaptive local operations achieve no higher exact yield? | [Exact rectangle-cut law](science/exact-cut-law.md) |
+| How do we build the attaining measurement? | [Flow and measurement](science/attaining-instrument.md) |
+| How does the optimum change with conditional fidelity? | [Qutrit fidelity frontier](science/fidelity-frontier.md) |
+| Which conclusions follow from earlier swapping results? | [Related work](references/RELATED_WORK.md) |
+
+The [science map](science/README.md) connects the proof, instrument and physical examples. The model uses known pure resources, calibrated local measurements and classical communication. The probabilities count all attempts after the source state is supplied.
+
+## Learn and reproduce
+
+The [learning guide](learning/README.md) starts from John Watrous’s *The Theory of Quantum Information*. Its [source bridge](learning/SOURCE_BRIDGE.md), [30 milestones](learning/MILESTONES.md) and [worked tutorial](learning/TUTORIAL.md) lead from quantum instruments and separable maps to the exact and approximate bounds. The [machine-readable guide](llms.txt) points to the authoritative account for each result.
+
+Run the [finite checks](verification/README.md) from the repository root:
+
+```sh
+python -m pip install -r verification/requirements.txt
+python verification/run_all.py
+```
+
+## Purpose and contact
+
+This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).
