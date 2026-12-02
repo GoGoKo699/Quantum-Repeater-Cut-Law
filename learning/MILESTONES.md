@@ -98,7 +98,7 @@ The [source bridge](SOURCE_BRIDGE.md) maps the textbook to the prerequisite fact
 
 **Central question.** How does the maximally entangled target turn output dimensions into mass?
 
-**Understanding target.** Derive the squared projected norm $`\operatorname{Tr}(Q_A^{\mathsf T}Q_B)/k`$. Bound it in terms of the two retained dimensions.
+**Understanding target.** Derive the squared projected norm $`\mathrm{Tr}(Q_A^{\mathsf T}Q_B)/k`$. Bound it in terms of the two retained dimensions.
 
 **Dependencies and conceptual connection.** From M02 and M08, see why local projectors can change with a branch while the dimension-only lower bound still applies.
 

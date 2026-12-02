@@ -28,22 +28,22 @@ The order of factors here follows the register order $`A,B,R`$. Include the pres
 
 The right side has rank one, so every nonzero $`|\chi_x\rangle`$ is proportional to $`|\Phi_k\rangle`$. Write $`p_x=\|\chi_x\|^2`$. Trace nonincrease gives the same Kraus completeness inequality after refinement. Finite-dimensional separability gives a finite product Kraus decomposition, covering finite-round LOCC and any limits of these success maps.
 
-Fix a rectangle with $`r>0`$ and let $`P_S,P_T`$ be the projectors onto its two coordinate spans. For branch $`x`$, let $`Q_{A,x}`$ project onto the orthogonal complement of $`A_x\operatorname{ran}(I-P_S)`$ in Alice's $`k`$-dimensional output. Define $`Q_{B,x}`$ from $`B_x,P_T`$ in the same way. Their ranks satisfy
+Fix a rectangle with $`r>0`$ and let $`P_S,P_T`$ be the projectors onto its two coordinate spans. For branch $`x`$, let $`Q_{A,x}`$ project onto the orthogonal complement of $`A_x\mathrm{ran}(I-P_S)`$ in Alice's $`k`$-dimensional output. Define $`Q_{B,x}`$ from $`B_x,P_T`$ in the same way. Their ranks satisfy
 
 ```math
-\operatorname{rank}Q_{A,x}\geq k-h,\qquad
-\operatorname{rank}Q_{B,x}\geq k-g.
+\mathrm{rank}Q_{A,x}\geq k-h,\qquad
+\mathrm{rank}Q_{B,x}\geq k-g.
 ```
 
 These projections discard all images of the corresponding omitted input subspaces. Consequently $`Q_{A,x}A_x=Q_{A,x}A_xP_S`$ and $`Q_{B,x}B_x=Q_{B,x}B_xP_T`$. On the ideal pair,
 
 ```math
 \langle\Phi_k|Q_{A,x}\otimes Q_{B,x}|\Phi_k\rangle
-=\frac{1}{k}\operatorname{Tr}\bigl(Q_{A,x}^{\mathsf T}Q_{B,x}\bigr)
+=\frac{1}{k}\mathrm{Tr}\bigl(Q_{A,x}^{\mathsf T}Q_{B,x}\bigr)
 \geq\frac{r}{k}.
 ```
 
-Here the transpose uses the canonical basis of $`|\Phi_k\rangle`$. For projections $`Q,Q'`$, the trace of their product is at least $`\operatorname{rank}Q+\operatorname{rank}Q'-k`$, since $`\operatorname{Tr}(Q(I-Q'))\leq\operatorname{Tr}(I-Q')`$.
+Here the transpose uses the canonical basis of $`|\Phi_k\rangle`$. For projections $`Q,Q'`$, the trace of their product is at least $`\mathrm{rank}Q+\mathrm{rank}Q'-k`$, since $`\mathrm{Tr}(Q(I-Q'))\leq\mathrm{Tr}(I-Q')`$.
 
 Apply the projections within each branch. Using the pullback identities and the fact that projections are contractions,
 

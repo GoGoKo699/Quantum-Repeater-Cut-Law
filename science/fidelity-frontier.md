@@ -26,8 +26,8 @@ The probabilities `b` and `d` are the input weights of the weak-row by weak-colu
 F_*(p)=
 \begin{cases}
 1, & 0\lt p\le p_0,\\[3pt]
-\dfrac{(\sqrt b+\sqrt{2(p-b)})^2}{3p}, & p_0\lt p\le p_s,\\[9pt]
-\dfrac{\bigl(\sqrt{(p-p_s)c}+2\sqrt{d(1-c)}+\sqrt{b(1+c)}\bigr)^2}{3p},
+\frac{(\sqrt b+\sqrt{2(p-b)})^2}{3p}, & p_0\lt p\le p_s,\\[9pt]
+\frac{\bigl(\sqrt{(p-p_s)c}+2\sqrt{d(1-c)}+\sqrt{b(1+c)}\bigr)^2}{3p},
 & p>\max\{p_0,p_s\}.
 \end{cases}
 ```

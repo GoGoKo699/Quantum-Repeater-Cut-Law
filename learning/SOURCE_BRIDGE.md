@@ -15,7 +15,7 @@ John Watrous, *The Theory of Quantum Information*, Cambridge University Press, A
 ## Notation and the steps in the project
 
 - Watrous uses spaces such as $`\mathcal X,\mathcal Y`$ and writes the rank-one operator of a vector $`u`$ as $`uu^*`$. Here $`A,B`$ label the endpoint laboratories and $`R`$ labels the helper register. The reduced endpoint data are a table $`P`$ in the calibrated product basis. Projecting the *input* to cells in a rectangle $`S\times T`$ leaves squared norm $`P(S,T)`$.
-- The target $`\lvert\Phi_k\rangle`$ has $`k`$ uniform Schmidt probabilities. With both output bases fixed by the target, its squared norm after projections $`Q_A,Q_B`$ is $`\operatorname{Tr}(Q_A^{\mathsf T}Q_B)/k`$. The project chooses these projections from each local Kraus operator to erase all input directions outside the designated rectangle.
+- The target $`\lvert\Phi_k\rangle`$ has $`k`$ uniform Schmidt probabilities. With both output bases fixed by the target, its squared norm after projections $`Q_A,Q_B`$ is $`\mathrm{Tr}(Q_A^{\mathsf T}Q_B)/k`$. The project chooses these projections from each local Kraus operator to erase all input directions outside the designated rectangle.
 - An instrument outcome has both a trace and a conditional state. Here $`p`$ is the sum of traces of accepted outcomes. The two endpoint operations interpret the same accepted label as a matching and a phase from one joint helper measurement.
 - Watrous writes $`F`$ for root fidelity. The project's conditional fidelity to the pure target is its square, so a target fidelity of $`1-\delta`$ corresponds to a root fidelity of at least $`\sqrt{1-\delta}`$.
 
