@@ -310,8 +310,8 @@ The [source bridge](SOURCE_BRIDGE.md) maps the textbook to the prerequisite fact
 
 **Central question.** Why can the weakest-link probability fail, and how can a repeater reach the joint optimum?
 
-**Understanding target.** Explain the source diagonal, rectangle projection, flow cut, matching filter, and correction in one chain of reasoning. State what a conditional fidelity tolerance changes and where the calibrated-source assumptions enter.
+**Understanding target.** Explain the source diagonal, rectangle projection, flow cut, matching filter, and correction in one chain of reasoning. State what a conditional fidelity tolerance changes and where the calibrated-source assumptions enter. Compare the 12% unrestricted result with the 10.4830% passive optical upper bound on the same input. For one tagged signal, explain why the matched and private success probabilities must agree at the optical fidelity ceiling.
 
-**Dependencies and conceptual connection.** From M11–M29, connect the joint constraint and constructive remedy to the original physical task and its scope.
+**Dependencies and conceptual connection.** From M11–M29, connect the joint constraint and constructive remedy to the original physical task and its scope. Use the instrument and Schmidt-spectrum exercises in the [Watrous bridge](SOURCE_BRIDGE.md#follow-the-same-source-through-passive-optics) to compare the same input under a restricted helper.
 
 **Sources.** [Model](../science/model.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Fidelity frontier](../science/fidelity-frontier.md), [Worked tutorial](TUTORIAL.md).

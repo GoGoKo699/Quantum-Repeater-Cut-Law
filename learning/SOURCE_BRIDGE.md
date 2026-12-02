@@ -22,3 +22,9 @@ John Watrous, *The Theory of Quantum Information*, Cambridge University Press, A
 The elementary input-to-output relation is especially helpful. If a desired unnormalized endpoint vector has coefficient $`c_{ij}`$ on a cell with $`P_{ij}>0`$, the helper bra uses coefficient $`c_{ij}/\sqrt{P_{ij}}`$ on the corresponding cell label. Multiplication by the source amplitude cancels the denominator. A different ensemble changes this bra. The matching allocation ensures that the sum of success effects fits within the identity, so the remaining effect can be recorded as failure.
 
 Watrous supplies the language of reductions, measurements, channels, fidelity, and local transformations. The [exact proof](../science/exact-cut-law.md) derives the rectangle inequality, the [construction](../science/attaining-instrument.md) connects it to a matching flow, and the [tutorial](TUTORIAL.md) works the allocation through one qutrit experiment.
+
+## Follow the same source through passive optics
+
+- [§2.3.1, pp. 100–107](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=108) gives the measurement rule. Keep the full count record, then refine the endpoint operations into their success and failure outcomes. Compare the sum of accepted traces with the fidelity conditioned on success.
+- [§6.1.2, pp. 324–331](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=332) gives the product-map description of local operations. Use it after the count record to understand why the optical determinant budget survives endpoint filtering.
+- [§6.2.1, pp. 339–344](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=347) develops the Schmidt spectrum description of pure-state conversion. On a matched count record, compare the deterministic rule there with the stochastic filter that caps the three unnormalized Schmidt masses. Calculate $`3\ell_3`$, where $`\ell_3`$ is the smallest such mass, and add it over records. [One-auxiliary optical comparison](../science/one-auxiliary-comparison.md)

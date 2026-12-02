@@ -9,6 +9,7 @@ A repeater holds the inward halves of two pure entangled links. It measures thos
 | Study every part of the argument in dependency order | [30 milestones](MILESTONES.md) |
 | Read the formal result and construction | [Model](../science/model.md), [exact cut law](../science/exact-cut-law.md), and [attaining instrument](../science/attaining-instrument.md) |
 | Allow conditional error in the accepted pair | [Fidelity frontier](../science/fidelity-frontier.md) |
+| Compare the helper measurement with a photon-counting relay | [One-auxiliary optical comparison](../science/one-auxiliary-comparison.md) |
 | Reproduce the finite calculations | [Verification](../verification/README.md) |
 
 The educational anchor is John Watrous's *The Theory of Quantum Information* (Cambridge University Press, 2018). The bridge points to the author-hosted copy and the specific sections used here.

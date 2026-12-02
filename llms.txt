@@ -14,6 +14,8 @@
 - [Attaining instrument](science/attaining-instrument.md): Capacitated flow, partial-matching decomposition, phase measurement, correction and resource accounting.
 - [Qutrit fidelity frontier](science/fidelity-frontier.md): Optimal conditional squared fidelity at fixed acceptance probability for links with two equal small Schmidt probabilities.
 
+- [One-auxiliary optical comparison](science/one-auxiliary-comparison.md): Acceptance limits for a passive photon-counting relay and comparison with fixed optical analyzers.
+
 ## Study and reproduce
 
 - [Learning guide](learning/README.md): Self-directed path from measurements to locally prepared maximally entangled states.
