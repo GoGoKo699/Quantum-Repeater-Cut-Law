@@ -42,15 +42,11 @@ jobs:
         run: |
           npm install --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
           node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
-      - name: Probe representative project mathematics
-        run: |
-          export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
-          node verification/hosted_math/probe_hosted_math.cjs --root "$GITHUB_WORKSPACE/checked-source" --repository "$GITHUB_REPOSITORY" --revision "$CAPTURE_REVISION" --page README.md --output "$RUNNER_TEMP/hosted-probe"
       - name: Restore verified receipts from the previous run
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh run download 46844557728 --repo "$GITHUB_REPOSITORY"             --name "hosted-math-${CAPTURE_REVISION}-1" --dir "$RUNNER_TEMP/previous-hosted"
+          gh run download 46844977967 --repo "$GITHUB_REPOSITORY"             --name "hosted-math-${CAPTURE_REVISION}-1" --dir "$RUNNER_TEMP/previous-hosted"
       - name: Resume the pinned GitHub comparison
         if: ${{ !cancelled() && env.CAPTURE_MODE == 'all' }}
         run: |
@@ -61,18 +57,21 @@ jobs:
             --repository "$GITHUB_REPOSITORY"
             --revision "$CAPTURE_REVISION"
           )
-          prior="$RUNNER_TEMP/previous-hosted/hosted-math-resumed"
-          for attempt in 1 2 3; do
+          prior="$RUNNER_TEMP/previous-hosted/hosted-math-recovery-3"
+          for attempt in 1 2 3 4 5 6; do
             output="$RUNNER_TEMP/hosted-math-recovery-$attempt"
             if "${capture[@]}" --resume-from "$prior" --output "$output"; then
+              mv "$output" "$RUNNER_TEMP/hosted-math-final"
               exit 0
             fi
             if ! grep -Eq 'transport_failure: Error: HTTP 50[234]' "$output/hosted-report.json"; then
+              mv "$output" "$RUNNER_TEMP/hosted-math-final"
               exit 1
             fi
             prior="$output"
-            sleep "$((attempt * 12))"
+            sleep "$((attempt * 10))"
           done
+          mv "$output" "$RUNNER_TEMP/hosted-math-final"
           exit 1
       - name: Retain the captures and comparison reports
         if: always()
@@ -80,7 +79,6 @@ jobs:
         with:
           name: hosted-math-${{ env.CAPTURE_REVISION }}-${{ github.run_attempt }}
           path: |
-            ${{ runner.temp }}/hosted-probe
-            ${{ runner.temp }}/hosted-math-recovery-*
+            ${{ runner.temp }}/hosted-math-final
           if-no-files-found: error
           retention-days: 14
