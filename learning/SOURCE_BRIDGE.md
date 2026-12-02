@@ -1,0 +1,24 @@
+# Bridge from Watrous to the repeater cut law
+
+John Watrous, *The Theory of Quantum Information*, Cambridge University Press, April 2018. The [author's book page](https://cs.uwaterloo.ca/~watrous/TQI/) provides the [standard-layout 2018 author manuscript](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf) and errata. The table gives printed pages and links to the corresponding PDF pages in that manuscript.
+
+| Read in Watrous | Use it here |
+|---|---|
+| [§2.1.3, pp. 67–72](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=75), reductions and purifications | Reducing the source to the endpoints gives the diagonal operator with cell probabilities $`P_{ij}`$. A purification stores the corresponding cell labels in orthonormal helper states. See the [source model](../science/model.md). |
+| [§2.2.2, pp. 77–90](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=85), representations of channels | Apply the Kraus form to each accepted branch and the trace constraint to their sum. Kraus completeness bounds the mass of a rectangle after successful operations. See the [converse](../science/exact-cut-law.md). |
+| [§§2.3.1–2.3.2, pp. 100–112](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=108), measurements and instruments | Distinguish a classical label from the conditional endpoint state. The helper combines a diagonal filter with a phase measurement and sends both labels. See the [instrument](../science/attaining-instrument.md). |
+| [Exercise 2.2, p. 120](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=128), realization of an ensemble by measuring a purification | View the matching and phase branches as an ensemble of the endpoint marginal, including failure. The construction gives the helper measurement explicitly on the nonzero cell support. |
+| [§3.2.3 and Theorem 3.27, pp. 155–156](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=163), fidelity and channel monotonicity | Work in the qutrit target output spaces by applying a local compression that fixes the target and cannot lower fidelity. The four-block proof then bounds the pure-target overlap using Cauchy–Schwarz. See the [fidelity analysis](../science/fidelity-frontier.md). |
+| [§6.1.2, pp. 324–331](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=332), separable maps and local operations with classical communication | Replace each complete local transcript by a product of local maps. The converse allows any separable operation across the three laboratories. |
+| [§6.2.1, pp. 339–344](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=347), pure-state entanglement transformation | Interpret the target by its uniform Schmidt probabilities. This section treats deterministic bipartite conversion. The [related-work account](../references/RELATED_WORK.md) credits Vidal for the stochastic bipartite benchmark. |
+
+## Notation and the steps in the project
+
+- Watrous uses spaces such as $`\mathcal X,\mathcal Y`$ and writes the rank-one operator of a vector $`u`$ as $`uu^*`$. Here $`A,B`$ label the endpoint laboratories and $`R`$ labels the helper register. The reduced endpoint data are a table $`P`$ in the calibrated product basis. Projecting the *input* to cells in a rectangle $`S\times T`$ leaves squared norm $`P(S,T)`$.
+- The target $`\lvert\Phi_k\rangle`$ has $`k`$ uniform Schmidt probabilities. With both output bases fixed by the target, its squared norm after projections $`Q_A,Q_B`$ is $`\operatorname{Tr}(Q_A^{\mathsf T}Q_B)/k`$. The project chooses these projections from each local Kraus operator to erase all input directions outside the designated rectangle.
+- An instrument outcome has both a trace and a conditional state. Here $`p`$ is the sum of traces of accepted outcomes. The two endpoint operations interpret the same accepted label as a matching and a phase from one joint helper measurement.
+- Watrous writes $`F`$ for root fidelity. The project's conditional fidelity to the pure target is its square, so a target fidelity of $`1-\delta`$ corresponds to a root fidelity of at least $`\sqrt{1-\delta}`$.
+
+The elementary input-to-output relation is especially helpful. If a desired unnormalized endpoint vector has coefficient $`c_{ij}`$ on a cell with $`P_{ij}>0`$, the helper bra uses coefficient $`c_{ij}/\sqrt{P_{ij}}`$ on the corresponding cell label. Multiplication by the source amplitude cancels the denominator. A different ensemble changes this bra. The matching allocation ensures that the sum of success effects fits within the identity, so the remaining effect can be recorded as failure.
+
+Watrous supplies the language of reductions, measurements, channels, fidelity, and local transformations. The [exact proof](../science/exact-cut-law.md) derives the rectangle inequality, the [construction](../science/attaining-instrument.md) connects it to a matching flow, and the [tutorial](TUTORIAL.md) works the allocation through one qutrit experiment.

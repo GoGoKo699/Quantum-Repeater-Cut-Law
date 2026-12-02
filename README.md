@@ -7,7 +7,7 @@
 Let $`P_{ij}`$ be the known diagonal probabilities of the two endpoint systems in a product basis. The helper holds a purification. For independent pure links with Schmidt probability vectors $`a,b`$, this table is $`P_{ij}=a_i b_j`$. The largest probability of heralding an exact maximally entangled state of Schmidt rank $`k`$ is
 
 ```math
-p_k^*(P)=\min_{S,T:\; |S^c|+|T^c|<k}
+p_k^*(P)=\min_{S,T:\; |S^c|+|T^c|\lt k}
   \frac{k\sum_{i\in S,\,j\in T}P_{ij}}{k-|S^c|-|T^c|}.
 ```
 

@@ -1,0 +1,16 @@
+# Scientific account
+
+A repeater receives two known pure links and tries to produce an exact maximally entangled state at the endpoints. A single-link concentration bound checks each side separately. When the target has three or more Schmidt coefficients, one cut can constrain both sides at once. The same cut law applies to correlated sources specified by a product-basis-diagonal endpoint marginal.
+
+1. [Operational model](model.md) defines the source, success flag, target and operation classes.
+2. [Exact cut law](exact-cut-law.md) proves the converse by projecting the output of every successful product Kraus operator and pulling that projection back to the input rectangle.
+3. [Attaining instrument](attaining-instrument.md) uses capacitated flow to allocate the diagonal probabilities. A coherent Fourier measurement of the matched alternatives prepares a maximally entangled pair with a known phase.
+4. [Qutrit fidelity frontier](fidelity-frontier.md) gives the optimal conditional fidelity at every success probability for identical links of spectrum $`(1-2\eta,\eta,\eta)`$. Its construction interpolates from exact heralding to deterministic delivery.
+
+## What the cuts measure
+
+For the target rank $`k`$, excluding one coordinate from either side removes at most one dimension from the forced overlap after projection. At rank two, a nonzero overlap survives only when the total number of excluded coordinates is zero or one. At rank three, a cut can exclude one coordinate at each endpoint and still demand a positive overlap. For the qutrit example with $`\eta=0.1`$, this cut sees a joint probability $`(2\eta)^2=0.04`$ and limits exact success to $`0.12`$. The same pure-link probabilities at the two endpoints admit different yields if the diagonal source is correlated. The [finite examples](exact-cut-law.md) display this dependence.
+
+The exact result covers separable operation bounds and an attaining one-way local protocol from the helper. The fidelity result covers the specified qutrit family and ideal calibrated local operations. A source's generation time and memory decoherence require a separate repeater model.
+
+[Project overview](../README.md) · [Related work](../references/RELATED_WORK.md) · [Finite checks](../verification/README.md)
