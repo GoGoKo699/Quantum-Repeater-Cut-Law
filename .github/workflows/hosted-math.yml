@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 20
     env:
-      CAPTURE_MODE: probe
-      CAPTURE_REVISION: 013010974543f811ab473a3ef07de3489b5204c6
+      CAPTURE_MODE: all
+      CAPTURE_REVISION: 654b31e0641e1b462fdf105f5fba98b979f4f503
     steps:
       - name: Check out validation helpers
         uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
