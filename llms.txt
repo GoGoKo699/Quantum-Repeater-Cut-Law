@@ -1,6 +1,6 @@
 # Quantum Repeater Cut Law
 
-> Finite one-shot entanglement swapping with a sharp success probability and an explicit attaining helper measurement. A conditional-fidelity extension resolves the entire frontier for identical qutrit spike spectra.
+> One-shot entanglement swapping with a sharp exact success probability and an explicit helper measurement. The conditional-fidelity frontier also covers unequal two-level Schmidt spectra and multiplicities in any finite common dimension.
 
 ## Orientation
 
@@ -12,7 +12,8 @@
 - [Source and target](science/model.md): Known pure helper state, product-basis-diagonal endpoint marginal, exact target rank and acceptance flag.
 - [Exact probability](science/exact-cut-law.md): Rectangle converse for separable operations, weakest-link reduction at rank two and a strict qutrit example.
 - [Attaining instrument](science/attaining-instrument.md): Capacitated flow, partial-matching decomposition, phase measurement, correction and resource accounting.
-- [Qutrit fidelity frontier](science/fidelity-frontier.md): Optimal conditional squared fidelity at fixed acceptance probability for links with two equal small Schmidt probabilities.
+- [Two-level fidelity frontier](science/two-level-fidelity.md): Optimal conditional squared fidelity at fixed acceptance probability, three tail constraints, and an attaining helper measurement.
+- [Qutrit fidelity frontier](science/fidelity-frontier.md): Closed-form specialization to identical links with two equal small Schmidt probabilities.
 
 - [One-auxiliary optical comparison](science/one-auxiliary-comparison.md): Acceptance limits for a passive photon-counting relay and comparison with fixed optical analyzers.
 
