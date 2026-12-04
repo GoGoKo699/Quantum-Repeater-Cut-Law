@@ -8,7 +8,7 @@ A repeater holds the inward halves of two pure entangled links. It measures thos
 | Connect familiar quantum information concepts to the proof | [Watrous bridge](SOURCE_BRIDGE.md) |
 | Study every part of the argument in dependency order | [30 milestones](MILESTONES.md) |
 | Read the formal result and construction | [Model](../science/model.md), [exact cut law](../science/exact-cut-law.md), and [attaining instrument](../science/attaining-instrument.md) |
-| Allow conditional error in the accepted pair | [Fidelity frontier](../science/fidelity-frontier.md) |
+| Allow conditional error in the accepted pair | [Two-level fidelity frontier](../science/two-level-fidelity.md) and [closed qutrit formula](../science/fidelity-frontier.md) |
 | Compare the helper measurement with a photon-counting relay | [One-auxiliary optical comparison](../science/one-auxiliary-comparison.md) |
 | Reproduce the finite calculations | [Verification](../verification/README.md) |
 

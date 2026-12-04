@@ -59,3 +59,16 @@ For a target of rank $`k`$, choose any row subset $`S`$ and column subset $`T`$.
 To try a success probability $`p`$, send a total flow $`p`$ through the table, with capacities $`P_{ij}`$ on cells and $`p/k`$ at each row and column. A single size-$`k`$ matching uses $`k`$ distinct rows and columns, so these marginal capacities are natural for a mixture of such matchings. The flow cut for $`S,T`$ has capacity $`P(S,T)+(p/k)(|S^{\mathsf c}|+|T^{\mathsf c}|)`$. Requiring capacity at least $`p`$ recovers the quantum rectangle bound. A decomposition of an optimal flow into matchings provides the inputs to the three measurement steps. See the [flow and measurement proof](../science/attaining-instrument.md).
 
 The [fidelity frontier](../science/fidelity-frontier.md) relaxes the accepted pair's fidelity for these same qutrit links. Unequal Schmidt weights within the four matchings give success probability $`0.36`$ at conditional fidelity $`25/27`$. At higher acceptance the optimum starts using the previously unused $`(0,0)`$ cell and the attaining measurement changes. All probabilities here count attempts from ready, calibrated links.
+
+## Change the two spectra independently
+
+Use left probabilities $`(0.7,0.1,0.1,0.1)`$ and right probabilities $`(0.4,0.4,0.1,0.1)`$. Group the larger probabilities on each side. The block masses, in strong–strong through weak–weak order, are $`(0.56,0.14,0.24,0.06)`$. If the strong output spaces are orthogonal in the target basis, their overlap parameter is $`c=0`$ and the four target weights before dividing by four are $`(0,1,2,1)`$.
+
+At acceptance $`0.30`$ the joint weak block uses its full mass $`0.06`$. The two cross blocks receive the remaining $`0.24`$ in the ratio $`1:2`$. The resulting squared fidelity is
+
+```math
+F_*(0.30)=\frac{(\sqrt{0.08}+\sqrt{2(0.16)}+\sqrt{0.06})^2}{4(0.30)}
+\approx 0.99641016.
+```
+
+The cross ratios in the proof are both $`\sqrt{0.08}`$, as is the limiting strong–strong ratio. The joint weak ratio is $`\sqrt{0.06}`$. The derivative of the optimized bracket as the strong projections begin to overlap is therefore negative. Concavity certifies the maximum at zero overlap. At acceptance one, all four masses are used and the optimal projections do overlap. The [general proof](../science/two-level-fidelity.md) explains why the same bound applies even if the endpoints adapt their operations before the helper measures.

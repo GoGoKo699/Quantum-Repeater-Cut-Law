@@ -10,6 +10,8 @@ at the endpoints of the two links. Let `p` be the probability of a public succes
 
 The optimum below holds among all tripartite separable operations, so it bounds any adaptive LOCC strategy. A single helper measurement and a broadcast attain it. Those instruments use known Schmidt bases and coefficients, and the analysis assumes ideal control.
 
+For different link spectra or larger dimensions with two groups of equal Schmidt probabilities per link, see the [two-level fidelity frontier](two-level-fidelity.md). The present page provides the closed-form identical-qutrit specialization.
+
 ## Exact frontier
 
 Write

@@ -19,7 +19,9 @@ One helper measurement attains the bound even when the converse allows all separ
 
 ## When fidelity can vary
 
-For two identical links with Schmidt probabilities $`(1-2\eta,\eta,\eta)`$, the [fidelity frontier](science/fidelity-frontier.md) gives the maximum conditional fidelity with a maximally entangled qutrit at each acceptance probability. A single helper measurement attains the frontier through deterministic delivery. A bound on the four blocks obtained by separating the large Schmidt coordinate from the two small ones certifies the optimum. At $`\eta=0.1`$, the optimal exact yield is $`0.12`$ and the two-tail cut continues to determine the frontier up to acceptance $`0.36`$.
+For two links that each have two groups of equal Schmidt probabilities, the [fidelity frontier](science/two-level-fidelity.md) gives the best conditional fidelity at every acceptance probability. The groups may have different probabilities and sizes at the two endpoints. Three tail-mass constraints certify the optimum even for adaptive local protocols, and one helper measurement attains it.
+
+For example, the links with probabilities $`(0.7,0.1,0.1,0.1)`$ and $`(0.4,0.4,0.1,0.1)`$ give exact pairs on 24% of attempts. Accepting every attempt gives fidelity 0.73026, compared with 0.72395 for cyclic Bell swapping with local corrections. For identical spike qutrits the [closed formula](science/fidelity-frontier.md) gives the thresholds directly. At $`\eta=0.1`$ it gives 12% exact yield, and the joint tail alone determines the frontier up to 36% acceptance.
 
 ## Read the science
 
@@ -28,7 +30,7 @@ For two identical links with Schmidt probabilities $`(1-2\eta,\eta,\eta)`$, the 
 | What are the source, the allowed operations and the success criterion? | [Model and scope](science/model.md) |
 | Why can adaptive local operations achieve no higher exact yield? | [Exact rectangle-cut law](science/exact-cut-law.md) |
 | How do we build the attaining measurement? | [Flow and measurement](science/attaining-instrument.md) |
-| How does the optimum change with conditional fidelity? | [Qutrit fidelity frontier](science/fidelity-frontier.md) |
+| How does the optimum change with conditional fidelity? | [Two-level fidelity frontier](science/two-level-fidelity.md) and [closed qutrit formula](science/fidelity-frontier.md) |
 | How does a passive relay change the qutrit frontier? | [One-auxiliary optical comparison](science/one-auxiliary-comparison.md) |
 | Which conclusions follow from earlier swapping results? | [Related work](references/RELATED_WORK.md) |
 
@@ -43,6 +45,7 @@ Run the [finite checks](verification/README.md) from the repository root:
 ```sh
 python -m pip install -r verification/requirements.txt
 python verification/run_all.py
+python verification/check_two_level.py
 ```
 
 ## Purpose and contact

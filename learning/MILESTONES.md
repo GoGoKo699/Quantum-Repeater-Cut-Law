@@ -274,37 +274,37 @@ The [source bridge](SOURCE_BRIDGE.md) maps the textbook to the prerequisite fact
 
 **Dependencies and conceptual connection.** From M05–M06 and M23, identify what changes in the outcome condition while keeping one-copy accounting.
 
-**Sources.** [Fidelity frontier](../science/fidelity-frontier.md), [Watrous bridge](SOURCE_BRIDGE.md).
+**Sources.** [Two-level fidelity frontier](../science/two-level-fidelity.md), [qutrit specialization](../science/fidelity-frontier.md), [Watrous bridge](SOURCE_BRIDGE.md).
 
 ### M27 Four output blocks and the target overlap
 
 **Central question.** How can the approximate converse track more than the joint tail?
 
-**Understanding target.** Separate the outputs into four blocks using the branch's images of the strong input labels. Bound overlaps blockwise and use concavity to combine the branch masses. Grouping the nontail blocks recovers the binary tail bound.
+**Understanding target.** Separate the outputs into four blocks using the branch's images of the strong input subspaces. Derive all four target weights from the ranks and projection overlap. Pull the three tail constraints back to the input and use weighted Cauchy–Schwarz to bound the total fidelity.
 
 **Dependencies and conceptual connection.** From M13–M15 and M26, replace the exact retained fraction by an overlap bound that also tracks row and column mass.
 
-**Sources.** [Fidelity frontier](../science/fidelity-frontier.md), [Watrous bridge](SOURCE_BRIDGE.md).
+**Sources.** [Two-level fidelity frontier](../science/two-level-fidelity.md), [Watrous bridge](SOURCE_BRIDGE.md).
 
-### M28 Tune a qutrit matching to a lower fidelity
+### M28 Allocate mass at a fixed acceptance
 
-**Central question.** What gains become possible if the three accepted Schmidt weights can differ?
+**Central question.** How can the helper trade conditional fidelity for a larger acceptance probability when the links have unequal spectra?
 
-**Understanding target.** Follow the matching construction when the constrained tail cell carries a smaller Schmidt probability. Explain why accepting above the combined mass of the tail and cross blocks requires using the strong–strong block and changes the attaining ensemble.
+**Understanding target.** Allocate mass in proportion to the four target weights until a block cap binds. Work the unequal four-dimensional example at 30% acceptance. In the identical qutrit case, identify the threshold above which the optimum uses the strong–strong block.
 
 **Dependencies and conceptual connection.** From M21–M24 and M26–M27, treat the ideal amplitudes as one endpoint of a controlled acceptance tradeoff.
 
-**Sources.** [Fidelity frontier](../science/fidelity-frontier.md).
+**Sources.** [Two-level fidelity frontier](../science/two-level-fidelity.md), [qutrit specialization](../science/fidelity-frontier.md), [worked tutorial](TUTORIAL.md).
 
 ### M29 Read an exact certificate and a finite check
 
 **Central question.** What evidence establishes the optimum, and what does the verifier reproduce?
 
-**Understanding target.** Separate the universal proof from finite matching-LP agreement and direct checks of measurement positivity, normalization, and conditional output.
+**Understanding target.** Separate the general proof from finite matching-LP agreement and direct checks of measurement positivity, normalization, and conditional output. In the fidelity proof, identify the cut associated with a positive weight and explain why its capacity is saturated by the candidate allocation.
 
 **Dependencies and conceptual connection.** From M23–M28, use the calculations to inspect specific examples and failure modes while retaining the proof as the basis of the general claim.
 
-**Sources.** [Verification](../verification/README.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Fidelity frontier](../science/fidelity-frontier.md).
+**Sources.** [Verification](../verification/README.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Two-level fidelity frontier](../science/two-level-fidelity.md).
 
 ### M30 The complete scientific story
 
@@ -314,4 +314,4 @@ The [source bridge](SOURCE_BRIDGE.md) maps the textbook to the prerequisite fact
 
 **Dependencies and conceptual connection.** From M11–M29, connect the joint constraint and constructive remedy to the original physical task and its scope. Use the instrument and Schmidt-spectrum exercises in the [Watrous bridge](SOURCE_BRIDGE.md#follow-the-same-source-through-passive-optics) to compare the same input under a restricted helper.
 
-**Sources.** [Model](../science/model.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Fidelity frontier](../science/fidelity-frontier.md), [Worked tutorial](TUTORIAL.md).
+**Sources.** [Model](../science/model.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Two-level fidelity frontier](../science/two-level-fidelity.md), [Worked tutorial](TUTORIAL.md).
