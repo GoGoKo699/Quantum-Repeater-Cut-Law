@@ -100,7 +100,7 @@ The second factor is at most its value at $`c_*`$. After summing branches, the f
 
 ## One attaining helper measurement
 
-Choose a unitary $`U`$ with squared block Frobenius norms $`t_i(c_*)`$, using the projection rotation above. Multiply its blocks by $`\sqrt{x_i/t_i(c_*)}`$ to obtain a matrix $`M`$ of squared norm $`p`$, using zero for a zero-weight block. The overlap of the corresponding unnormalized state with $`\operatorname{vec}(U)/\sqrt d`$ has squared magnitude $`(\sum_i\sqrt{x_i t_i(c_*)})^2/d`$. One local unitary brings that target to $`|\Phi_d\rangle`$.
+Choose a unitary $`U`$ with squared block Frobenius norms $`t_i(c_*)`$, using the projection rotation above. Multiply its blocks by $`\sqrt{x_i/t_i(c_*)}`$ to obtain a matrix $`M`$ of squared norm $`p`$, using zero for a zero-weight block. The overlap of the corresponding unnormalized state with $`\mathrm{vec}(U)/\sqrt d`$ has squared magnitude $`(\sum_i\sqrt{x_i t_i(c_*)})^2/d`$. One local unitary brings that target to $`|\Phi_d\rangle`$.
 
 Form an equally weighted orbit of $`M`$ using independent diagonal Fourier phases at each endpoint and independent cyclic shifts within each strong and weak group. Average the phases after the shifts. The phase average erases off-diagonal entries of the orbit's subnormalized covariance. The shifts spread each block mass uniformly over that block. Thus the sum of the success ensembles' covariances is dominated by the calibrated diagonal source, since $`x_i\leq w_i`$ for each block. With these cyclic shifts the number of success labels is at most $`d^2r(d-r)s(d-s)`$.
 
