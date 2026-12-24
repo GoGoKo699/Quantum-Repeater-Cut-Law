@@ -17,7 +17,7 @@ The receiver marginal is diagonal in the product Schmidt basis. Its probability 
 
 ## Correlated probability tables
 
-The [exact cut law](exact-cut-law.md) holds for a general pure shared state whose receiver marginal is diagonal in some product basis. Write
+The [exact cut law](exact-cut-law.md) and the [fidelity theorem](general-fidelity.md) hold for a general pure shared state whose receiver marginal is diagonal in some product basis. Write
 
 ```math
 |\Psi_P\rangle_{ABR}
@@ -52,4 +52,8 @@ h=m-|S|,\qquad g=n-|T|,\qquad r=k-h-g.
 
 Only rectangles with $`r>0`$ constrain the exact yield. For independent links, $`P(S,T)=a(S)b(T)`$. This factorization lets us search only the rectangles formed by the smallest Schmidt probabilities on each side.
 
-Continue to the [converse and cut formula](exact-cut-law.md), the [measurement construction](attaining-instrument.md), or the [fidelity frontier](fidelity-frontier.md). The [project README](../README.md) summarizes the result.
+## Conditional fidelity
+
+For fixed $`0\lt p\le1`$, let $`\sigma`$ be the corrected unnormalized receiver output obtained by summing all accepted branches, with $`\mathrm{Tr}(\sigma)=p`$. The [general frontier](general-fidelity.md) optimizes $`\langle\Phi_k|\sigma|\Phi_k\rangle/p`$ in the same model. This scores the average over accepted labels and retains every failure in the acceptance budget.
+
+Continue to the [converse and cut formula](exact-cut-law.md), the [measurement construction](attaining-instrument.md), or the [general fidelity frontier](general-fidelity.md). The [project README](../README.md) summarizes the result.

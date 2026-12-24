@@ -7,12 +7,13 @@ A repeater receives two known pure links and tries to produce an exact maximally
 3. [Attaining instrument](attaining-instrument.md) uses capacitated flow to allocate the diagonal probabilities. A coherent Fourier measurement of the matched alternatives prepares a maximally entangled pair with a known phase.
 4. [Qutrit fidelity frontier](fidelity-frontier.md) gives the optimal conditional fidelity at every success probability for identical links of spectrum $`(1-2\eta,\eta,\eta)`$. Its construction interpolates from exact heralding to deterministic delivery.
 5. [Two-level fidelity frontier](two-level-fidelity.md) proves a four-block optimization for arbitrary dimension and unequal Schmidt probabilities and group ranks. Three tail cuts bound adaptive local operations and a single helper measurement attains the bound.
-6. [One-auxiliary optical comparison](one-auxiliary-comparison.md) compares the unrestricted helper with passive photon counting for the identical qutrit links.
+6. [General fidelity theorem](general-fidelity.md) optimizes the accepted average fidelity for every table and target rank in the model, including rectangular and sparse sources. The proof uses nested output subspaces and dual weights for fractional matchings.
+7. [One-auxiliary optical comparison](one-auxiliary-comparison.md) compares the unrestricted helper with passive photon counting for the identical qutrit links.
 
 ## What the cuts measure
 
 For the target rank $`k`$, excluding one coordinate from either side removes at most one dimension from the forced overlap after projection. At rank two, a nonzero overlap survives only when the total number of excluded coordinates is zero or one. At rank three, a cut can exclude one coordinate at each endpoint and still demand a positive overlap. For the qutrit example with $`\eta=0.1`$, this cut sees a joint probability $`(2\eta)^2=0.04`$ and limits exact success to $`0.12`$. The same pure-link probabilities at the two endpoints admit different yields if the diagonal source is correlated. The [finite examples](exact-cut-law.md) display this dependence.
 
-The exact result covers separable operation bounds and an attaining one-way local protocol from the helper. The fidelity results use independent links with two levels of Schmidt probabilities and ideal calibrated local operations. A source's generation time and memory decoherence require a separate repeater model.
+The exact result covers separable operation bounds and an attaining one-way local protocol from the helper. The general fidelity result has the same source and operation scope as the exact cut law. The two-level and qutrit formulas give smaller optimizations for structured independent links. A source's generation time and memory decoherence require a separate repeater model.
 
 [Project overview](../README.md) · [Related work](../references/RELATED_WORK.md) · [Finite checks](../verification/README.md)

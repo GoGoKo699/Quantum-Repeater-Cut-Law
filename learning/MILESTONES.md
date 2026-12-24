@@ -296,21 +296,21 @@ The [source bridge](SOURCE_BRIDGE.md) maps the textbook to the prerequisite fact
 
 **Sources.** [Two-level fidelity frontier](../science/two-level-fidelity.md), [qutrit specialization](../science/fidelity-frontier.md), [worked tutorial](TUTORIAL.md).
 
-### M29 Read an exact certificate and a finite check
+### M29 Certify the frontier for an arbitrary source
 
-**Central question.** What evidence establishes the optimum, and what does the verifier reproduce?
+**Central question.** Why can a single helper match a protocol with adaptive endpoint operations?
 
-**Understanding target.** Separate the general proof from finite matching-LP agreement and direct checks of measurement positivity, normalization, and conditional output. In the fidelity proof, identify the cut associated with a positive weight and explain why its capacity is saturated by the candidate allocation.
+**Understanding target.** Build a weighted Fourier measurement from accepted masses and a fractional matching. Use nested output bases to bound every tail rectangle. Explain how the additive matching weights turn these bounds into a fidelity certificate. Verify the three-by-four example and distinguish its weighted fidelity from an equal average over labels.
 
 **Dependencies and conceptual connection.** From M23–M28, use the calculations to inspect specific examples and failure modes while retaining the proof as the basis of the general claim.
 
-**Sources.** [Verification](../verification/README.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Two-level fidelity frontier](../science/two-level-fidelity.md).
+**Sources.** [General theorem](../science/general-fidelity.md), [worked example](TUTORIAL.md), [Verification](../verification/README.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Two-level fidelity frontier](../science/two-level-fidelity.md).
 
 ### M30 The complete scientific story
 
 **Central question.** Why can the weakest-link probability fail, and how can a repeater reach the joint optimum?
 
-**Understanding target.** Explain the source diagonal, rectangle projection, flow cut, matching filter, and correction in one chain of reasoning. State what a conditional fidelity tolerance changes and where the calibrated-source assumptions enter. Compare the 12% unrestricted result with the 10.4830% passive optical upper bound on the same input. For one tagged signal, explain why the matched and private success probabilities must agree at the optical fidelity ceiling.
+**Understanding target.** Explain the source diagonal, rectangle projection, flow cut, matching filter, and correction in one chain of reasoning. Recover the exact plateau of the [general frontier](../science/general-fidelity.md) by proportionality of the two tables. State where the calibrated-source assumptions enter. Compare the 12% unrestricted result with the 10.4830% passive optical upper bound on the same input. For one tagged signal, explain why the matched and private success probabilities must agree at the optical fidelity ceiling.
 
 **Dependencies and conceptual connection.** From M11–M29, connect the joint constraint and constructive remedy to the original physical task and its scope. Use the instrument and Schmidt-spectrum exercises in the [Watrous bridge](SOURCE_BRIDGE.md#follow-the-same-source-through-passive-optics) to compare the same input under a restricted helper.
 

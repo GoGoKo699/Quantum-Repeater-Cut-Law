@@ -25,6 +25,12 @@ Watrous supplies the language of reductions, measurements, channels, fidelity, a
 
 For two-level spectra, extend the projection exercise from single coordinates to subspaces of ranks $`r,s`$. The target overlap trace $`c`$ gives the four squared norms after projecting. In the [fidelity proof](../science/two-level-fidelity.md), three aggregate cut inequalities control adaptive operations. The allocation under individual block caps reaches the same optimum because the weighted overlap bound uses only those three cuts. Exercise 2.2 then turns the phase and within-group shift ensemble into one helper measurement, including the failure outcome.
 
+## Compare accepted labels at a fixed probability
+
+Return to Sections 2.3.1–2.3.2 and Section 6.1.2 of Watrous for the [general frontier](../science/general-fidelity.md). In each product Kraus branch, orthogonalize the images of the input directions in a shared order. Removing a prefix at each output eliminates every input outside the corresponding tail rectangle. Check why this works simultaneously for all prefix lengths. The array of target probabilities in the branch bases has uniform marginals because the target is maximally entangled. This is where the matching constraints enter.
+
+Exercise 2.2 gives the language for implementing an ensemble. Work backwards from the desired matched amplitudes to the helper filter. Sum the probabilities of its Fourier outcomes before normalizing the accepted state. The minimax and matching duality arguments needed to certify optimality are developed separately in the [proof](../science/general-fidelity.md).
+
 ## Follow the same source through passive optics
 
 - [§2.3.1, pp. 100–107](https://cs.uwaterloo.ca/~watrous/TQI/TQI.pdf#page=108) gives the measurement rule. Keep the full count record, then refine the endpoint operations into their success and failure outcomes. Compare the sum of accepted traces with the fidelity conditioned on success.
