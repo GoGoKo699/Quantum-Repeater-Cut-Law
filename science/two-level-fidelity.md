@@ -2,6 +2,8 @@
 
 Two links can give their largest Schmidt probabilities to different numbers of modes. Their optimal acceptance–fidelity tradeoff still reduces to four masses. One helper measurement attains the optimum, including deterministic delivery, and the converse allows all separable operations across the two endpoints and the helper.
 
+The [general frontier](general-fidelity.md) covers arbitrary link spectra and correlations. The direct argument here exploits uniformity within groups to reduce the number of variables.
+
 ## Source and optimum
 
 Use one ready, calibrated copy of each independent pure link in dimension $`d\geq 2`$. On the left, $`r`$ strong modes each have Schmidt probability $`(1-u)/r`$, and the other modes each have probability $`u/(d-r)`$. On the right the corresponding quantities are $`s`$ and $`v`$. Assume $`1\leq r,s\leq d-1`$ and order each link by its per-mode probabilities, so $`0\leq u\leq(d-r)/d`$ and $`0\leq v\leq(d-s)/d`$. The upper limits permit flat spectra and the lower limits allow absent weak modes. The Schmidt bases, group ranks and probabilities are known. The two probabilities and the two ranks may differ across the links.

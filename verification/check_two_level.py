@@ -173,14 +173,23 @@ def compare_cut_relaxation():
             {"type": "ineq", "fun": satisfy_cuts},
         ]
         start = np.r_[0.91 * x + 0.09 * np.array([probability, 0, 0, 0]), overlap]
-        cut_opt = minimize(
-            negative_bracket,
-            start,
-            method="SLSQP",
-            constraints=constraints,
-            bounds=[(0, probability)] * 4 + [(lower, upper)],
-            options={"ftol": 1e-11, "maxiter": 1000},
-        )
+        # Near a thin tail SLSQP can stop its line search before convergence.
+        # Retry from a point further inside the cut constraints. Moving mass
+        # into 00 preserves normalization and can only relax the three cuts.
+        for fraction in (1.0, 0.96, 0.8):
+            initial = start.copy()
+            initial[1:4] *= fraction
+            initial[0] += (1 - fraction) * start[1:4].sum()
+            cut_opt = minimize(
+                negative_bracket,
+                initial,
+                method="SLSQP",
+                constraints=constraints,
+                bounds=[(0, probability)] * 4 + [(lower, upper)],
+                options={"ftol": 1e-11, "maxiter": 1000},
+            )
+            if cut_opt.success:
+                break
         assert cut_opt.success, cut_opt.message
         assert abs(have_mass(cut_opt.x)) < 1e-8 and min(satisfy_cuts(cut_opt.x)) > -1e-8
         assert cut_opt.fun**2 / (d * probability) - fidelity < 2e-7

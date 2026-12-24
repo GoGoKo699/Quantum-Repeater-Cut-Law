@@ -19,6 +19,14 @@ One helper measurement attains the bound even when the converse allows all separ
 
 ## When fidelity can vary
 
+At any prescribed acceptance probability $`p`$, a single helper measurement still attains the optimum for **every** table in the model, including unequal dimensions, correlations and missing cells. The [general fidelity frontier](science/general-fidelity.md) compares two tables. Choose accepted masses $`0\le x\le P`$ totaling $`p`$ and a mixture $`t`$ of size-$`k`$ matchings, with each matching represented by its zero–one matrix. The best conditional squared fidelity is
+
+```math
+ F_*(p)=\frac{1}{kp}\left(\max_{x,t}\sum_{i,j}\sqrt{x_{ij}t_{ij}}\right)^2 .
+```
+
+The helper weights the matched amplitudes using both tables, reads the Fourier phase and broadcasts the correction. Even allowing the endpoints to act before the helper gives no improvement. In the worked three-by-four example, raising acceptance from the exact yield of **18.75%** to **80%** gives optimal mean fidelity **27/32** on the accepted trials.
+
 For two links that each have two groups of equal Schmidt probabilities, the [fidelity frontier](science/two-level-fidelity.md) gives the best conditional fidelity at every acceptance probability. The groups may have different probabilities and sizes at the two endpoints. Three tail-mass constraints certify the optimum even for adaptive local protocols, and one helper measurement attains it.
 
 For example, the links with probabilities $`(0.7,0.1,0.1,0.1)`$ and $`(0.4,0.4,0.1,0.1)`$ give exact pairs on 24% of attempts. Accepting every attempt gives fidelity 0.73026, compared with 0.72395 for cyclic Bell swapping with local corrections. For identical spike qutrits the [closed formula](science/fidelity-frontier.md) gives the thresholds directly. At $`\eta=0.1`$ it gives 12% exact yield, and the joint tail alone determines the frontier up to 36% acceptance.
@@ -30,7 +38,8 @@ For example, the links with probabilities $`(0.7,0.1,0.1,0.1)`$ and $`(0.4,0.4,0
 | What are the source, the allowed operations and the success criterion? | [Model and scope](science/model.md) |
 | Why can adaptive local operations achieve no higher exact yield? | [Exact rectangle-cut law](science/exact-cut-law.md) |
 | How do we build the attaining measurement? | [Flow and measurement](science/attaining-instrument.md) |
-| How does the optimum change with conditional fidelity? | [Two-level fidelity frontier](science/two-level-fidelity.md) and [closed qutrit formula](science/fidelity-frontier.md) |
+| How do arbitrary spectra and correlations change the frontier? | [General fidelity theorem and measurement](science/general-fidelity.md) |
+| How do two-group spectra simplify the optimization? | [Two-level fidelity frontier](science/two-level-fidelity.md) and [closed qutrit formula](science/fidelity-frontier.md) |
 | How does a passive relay change the qutrit frontier? | [One-auxiliary optical comparison](science/one-auxiliary-comparison.md) |
 | Which conclusions follow from earlier swapping results? | [Related work](references/RELATED_WORK.md) |
 
@@ -46,6 +55,7 @@ Run the [finite checks](verification/README.md) from the repository root:
 python -m pip install -r verification/requirements.txt
 python verification/run_all.py
 python verification/check_two_level.py
+python verification/check_general.py
 ```
 
 ## Purpose and contact

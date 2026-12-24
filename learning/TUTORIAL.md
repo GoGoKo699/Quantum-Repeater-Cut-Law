@@ -72,3 +72,11 @@ F_*(0.30)=\frac{(\sqrt{0.08}+\sqrt{2(0.16)}+\sqrt{0.06})^2}{4(0.30)}
 ```
 
 The cross ratios in the proof are both $`\sqrt{0.08}`$, as is the limiting strong–strong ratio. The joint weak ratio is $`\sqrt{0.06}`$. The derivative of the optimized bracket as the strong projections begin to overlap is therefore negative. Concavity certifies the maximum at zero overlap. At acceptance one, all four masses are used and the optimal projections do overlap. The [general proof](../science/two-level-fidelity.md) explains why the same bound applies even if the endpoints adapt their operations before the helper measures.
+
+## What if two accepted labels give different fidelities?
+
+Use the three-by-four source in the [general frontier](../science/general-fidelity.md). First sum the last two columns. Their total is $`5/80`$, so exact rank-three success costs at least one third of each accepted trial there. The maximum exact acceptance is $`15/80`$.
+
+Now accept $`64/80`$ of all attempts. Attenuate the first cell's amplitude by $`5/\sqrt{41}`$, changing its probability from $`41/80`$ to $`25/80`$. The remaining six occupied cells split into two disjoint matchings. The corrected Schmidt amplitudes are proportional to $`(5,3,1)`$ on the first and $`(4,2,3)`$ on the second. Sum the squared entries to find the two matching probabilities, $`35/80`$ and $`29/80`$. Both amplitude sums are nine, so the respective fidelities are $`81/(3\cdot35)`$ and $`81/(3\cdot29)`$.
+
+Conditioning on acceptance changes the weights to $`35/64`$ and $`29/64`$. They give the mean $`27/32`$. An unweighted mean would overstate performance because the more faithful outcome is less frequent. Compare the [upper certificate](../science/general-fidelity.md) with the direct measurement in [the verifier](../verification/check_general.py).
