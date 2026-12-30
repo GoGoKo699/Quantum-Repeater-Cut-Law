@@ -31,6 +31,10 @@ For two links that each have two groups of equal Schmidt probabilities, the [fid
 
 For example, the links with probabilities $`(0.7,0.1,0.1,0.1)`$ and $`(0.4,0.4,0.1,0.1)`$ give exact pairs on 24% of attempts. Accepting every attempt gives fidelity 0.73026, compared with 0.72395 for cyclic Bell swapping with local corrections. For identical spike qutrits the [closed formula](science/fidelity-frontier.md) gives the thresholds directly. At $`\eta=0.1`$ it gives 12% exact yield, and the joint tail alone determines the frontier up to 36% acceptance.
 
+## Several bottlenecks can fluctuate together
+
+On a fixed network with n copies of each pure link, the correction of order √n to the Bell yield depends on all minimum entropy cuts jointly. Two equal fluctuating links in series succeed with limiting probability one quarter at the leading rate. Cuts sharing a noisy link share its fluctuation. [Derivation and checks](science/network-fluctuations.md)
+
 ## Read the science
 
 | Question | Start here |

@@ -17,3 +17,7 @@ For the target rank $`k`$, excluding one coordinate from either side removes at 
 The exact result covers separable operation bounds and an attaining one-way local protocol from the helper. The general fidelity result has the same source and operation scope as the exact cut law. The two-level and qutrit formulas give smaller optimizations for structured independent links. A source's generation time and memory decoherence require a separate repeater model.
 
 [Project overview](../README.md) · [Related work](../references/RELATED_WORK.md) · [Finite checks](../verification/README.md)
+
+## Several bottlenecks can fluctuate together
+
+On a fixed network with n copies of each pure link, the correction of order √n to the Bell yield depends on all minimum entropy cuts jointly. Two equal fluctuating links in series succeed with limiting probability one quarter at the leading rate. Cuts sharing a noisy link share its fluctuation. [Derivation and checks](network-fluctuations.md)

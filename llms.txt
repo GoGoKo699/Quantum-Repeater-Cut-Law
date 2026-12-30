@@ -27,3 +27,7 @@
 - [Finite verification](verification/README.md): Commands, fixtures and the boundary between checks and proof.
 - [Related work](references/RELATED_WORK.md): Swapping, entanglement of assistance, deterministic swaps and the prior qubit case.
 - [Bibliography](references/references.bib): Structured references used by the scientific account.
+
+## Several bottlenecks can fluctuate together
+
+[Scientific result](science/network-fluctuations.md) — On a fixed network with n copies of each pure link, the correction of order √n to the Bell yield depends on all minimum entropy cuts jointly. Two equal fluctuating links in series succeed with limiting probability one quarter at the leading rate. Cuts sharing a noisy link share its fluctuation. [Numerical check](verification/check_network_fluctuations.py).
