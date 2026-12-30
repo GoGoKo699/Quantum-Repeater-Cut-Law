@@ -315,3 +315,5 @@ The [source bridge](SOURCE_BRIDGE.md) maps the textbook to the prerequisite fact
 **Dependencies and conceptual connection.** From M11–M29, connect the joint constraint and constructive remedy to the original physical task and its scope. Use the instrument and Schmidt-spectrum exercises in the [Watrous bridge](SOURCE_BRIDGE.md#follow-the-same-source-through-passive-optics) to compare the same input under a restricted helper.
 
 **Sources.** [Model](../science/model.md), [Exact cut law](../science/exact-cut-law.md), [Attaining instrument](../science/attaining-instrument.md), [Two-level fidelity frontier](../science/two-level-fidelity.md), [Worked tutorial](TUTORIAL.md).
+
+**Further synthesis.** Keep the Schmidt rank argument from the one-shot cut. How does a shared link change the probability that two cuts simultaneously clear the target? Compare the series and triangle examples and identify why a bad type can choose its own cut. [Derivation](../science/network-fluctuations.md)
