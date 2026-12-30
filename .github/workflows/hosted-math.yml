@@ -26,7 +26,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: 'cd6219372a68d1d9756d6093a87858af1e752fa3'
+      CAPTURE_REVISION: 'dfc4727915cfcf1e939a6fec154c22fa07f2ca06'
       PROOF_PAGE: 'science/network-fluctuations.md'
     steps:
       - name: Check out validation helper source
